@@ -18,20 +18,20 @@
 
 ---
 
-### 💫 Sobre Mí
+### Sobre Mí
 
 <img align="right" width="350" src="https://raw.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Coding GIF" />
 
-- 🔭 Soy un desarrollador de software enfocado en arquitecturas backend, construyendo soluciones escalables con **C# / .NET**.
-- 🌱 Actualmente profundizando en **Next.js**, **React** y **Desarrollo Frontend** moderno para complementar mis habilidades en el backend.
-- 💼 Diseño y construyo Bases de Datos empresariales robustas con **SQL Server, MySQL y PostgreSQL**.
-- 💬 Pregúntame sobre **.NET 8, Arquitectura Limpia, APIs o simulaciones de terminal interactivas**.
-- ⚡ Dato curioso: ¡Desarrollé un emulador de terminal interactivo completamente funcional dentro de mi portafolio web! ¡Échale un vistazo!
+- Soy un desarrollador de software enfocado en arquitecturas backend, construyendo soluciones escalables con **C# / .NET**.
+- Actualmente profundizando en **Next.js**, **React** y **Desarrollo Frontend** moderno para complementar mis habilidades en el backend.
+- Diseño y construyo Bases de Datos empresariales robustas con **SQL Server, MySQL y PostgreSQL**.
+- Pregúntame sobre **.NET 8, Arquitectura Limpia, APIs o simulaciones de terminal interactivas**.
+- Dato curioso: ¡Desarrollé un emulador de terminal interactivo completamente funcional dentro de mi portafolio web! ¡Échale un vistazo!
 
 <br/>
 
 <p align="left">
-  <strong>🚀 Sígueme en:</strong> <br/><br/>
+  <strong>Sígueme en:</strong> <br/><br/>
   <a href="https://portafolio-alpha-nine-96.vercel.app">
     <img src="https://img.shields.io/badge/Sitio_Web-Mi%20Portafolio-00ffd5?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
   </a>
@@ -45,7 +45,7 @@
 
 ---
 
-### 💻 Lenguajes y Herramientas que Domino
+### Lenguajes y Herramientas que Domino
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -55,7 +55,7 @@
 
 ---
 
-### ⚡ Estadísticas de GitHub
+### Estadísticas de GitHub
 
 <p align="center">
   <a href="https://github.com/Tomfmp2">
@@ -68,9 +68,9 @@
 
 ---
 
-### 🌟 Repositorios Destacados
+### Repositorios Destacados
 
-| 🏆 Repositorio                                                                   | 🚀 Stack Tecnológico              | 📖 Descripción                                                                   |
+| Repositorio                                                                   | Stack Tecnológico              | Descripción                                                                   |
 | -------------------------------------------------------------------------------- | ---------------------------------- | --------------------------------------------------------------------------------- |
 | [**Portafolio**](https://github.com/Tomfmp2/Portafolio)                       | `Next.js` `React` `Tailwind` | Portafolio web con estética cinemática y terminal interactiva con lógica real. |
 | [**ligaBetplay_C-**](https://github.com/melokaso1/ligaBetplay_C-)             | `C#` `.NET 8`                  | App de consola: Simulador del torneo de la Liga Betplay.                          |
