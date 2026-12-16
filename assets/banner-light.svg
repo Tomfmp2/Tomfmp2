@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Tomás Medina, desarrollador .NET</title>
+  <desc id="d">Desarrollador de software backend con C# y ASP.NET Core. APIs probadas, documentadas y mantenibles.</desc>
+  <rect width="1200" height="320" rx="16" fill="#E6E6E3"/>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="74" font-size="15" font-weight="600" letter-spacing="4" fill="#4A4A48">PORTAFOLIO 2026</text>
+    <text x="62" y="170" font-size="92" font-weight="800" letter-spacing="-2" fill="#111111">TOMÁS MEDINA</text>
+    <text x="66" y="222" font-size="25" font-weight="700" letter-spacing="5" fill="#B8420F">DESARROLLADOR .NET · BACKEND</text>
+    <rect x="66" y="246" width="96" height="4" fill="#B8420F"/>
+    <text x="66" y="286" font-size="20" fill="#4A4A48">APIs probadas, documentadas y mantenibles</text>
+  </g>
+  <g transform="translate(884 64)">
+    <rect width="252" height="192" rx="10" fill="#F6F6F4" stroke="#C9C9C6" stroke-width="1.5"/>
+    <circle cx="20" cy="20" r="5" fill="#B8420F"/><circle cx="38" cy="20" r="5" fill="#9A9A98"/><circle cx="56" cy="20" r="5" fill="#9A9A98"/>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">
+      <text x="22" y="76" fill="#B8420F">$</text><text x="42" y="76" fill="#111111">dotnet test</text>
+      <text x="22" y="112" fill="#B8420F">$</text><text x="42" y="112" fill="#111111">docker compose up</text>
+      <text x="22" y="148" fill="#B8420F">$</text><text x="42" y="148" fill="#111111">git push</text>
+    </g>
+  </g>
+</svg>
