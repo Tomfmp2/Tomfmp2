@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" alt="Tomás Medina, desarrollador .NET. APIs probadas, documentadas y mantenibles." width="100%">
-</picture>
+<img src="./assets/banner.svg" alt="Tomás Medina, desarrollador .NET. APIs probadas, documentadas y mantenibles." width="100%">
 
 <table>
   <tr>
@@ -11,7 +8,7 @@
   </tr>
 </table>
 
-## Stack
+## <img src="./assets/h-stack.svg" alt="Stack" width="100%">
 
 | Área | Herramientas |
 | :-- | :-- |
@@ -20,7 +17,7 @@
 | **Calidad y entrega** | xUnit · Testcontainers · Docker · GitHub Actions |
 | **Frontend** | React · TypeScript · Next.js · Tailwind CSS |
 
-## Proyectos
+## <img src="./assets/h-proyectos.svg" alt="Proyectos" width="100%">
 
 | Proyecto | Qué es | Stack |
 | :-- | :-- | :-- |
@@ -33,12 +30,12 @@
 
 Además: la web y la API de inscripción de *La Feria Mágica del Juguete* para el Centro Cultural del Oriente, en producción. El código es del cliente y es privado.
 
-## Cómo trabajo
+## <img src="./assets/h-como-trabajo.svg" alt="Cómo trabajo" width="100%">
 
 - **Pruebas desde el inicio:** unitarias y de integración, ejecutadas en cada cambio por el pipeline de CI.
 - **Arquitectura por capas:** el dominio no depende de frameworks ni de infraestructura.
 - **Decisiones documentadas:** registros de decisiones (ADR) y commits en formato Conventional Commits, como en OCAP.
 
-## Contacto
+## <img src="./assets/h-contacto.svg" alt="Contacto" width="100%">
 
 [Portafolio](https://portafolio-alpha-nine-96.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tomasmedinadev/) · [Correo](mailto:tom.pradamd@gmail.com)
