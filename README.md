@@ -1,4 +1,7 @@
-<img src="./assets/banner.svg" alt="Tomás Medina, desarrollador .NET. APIs probadas, documentadas y mantenibles." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Tomás Medina, desarrollador .NET. Skyline pixel-art donde cada edificio es una semana de contribuciones." width="100%">
+</picture>
 
 <table>
   <tr>
@@ -39,3 +42,10 @@ Además: la web y la API de inscripción de *La Feria Mágica del Juguete* para 
 ## <img src="./assets/h-contacto.svg" alt="Contacto" width="100%">
 
 [Portafolio](https://portafolio-alpha-nine-96.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tomasmedinadev/) · [Correo](mailto:tom.pradamd@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" alt="Gracias por pasar" width="100%">
+</picture>
+
+<sub>El banner se regenera cada día con mis contribuciones públicas ([cómo](./scripts/build.py)). Sin servicios externos.</sub>

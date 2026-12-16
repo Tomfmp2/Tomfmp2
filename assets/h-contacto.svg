@@ -1,20 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="CONTACTO">
   <title>CONTACTO</title>
   <style>
-.blink{animation:blink 1.1s steps(1) infinite}
-.tw{animation:tw 3.2s ease-in-out infinite}
-.l{animation:flick 12s steps(1) infinite}
-.cover{transform-box:fill-box;transform-origin:right;animation:reveal 12s steps(41) infinite}
-.cur{animation:blink 1.1s steps(1) infinite,move 12s steps(41) infinite}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-@keyframes tw{0%,100%{opacity:.12}50%{opacity:.95}}
-@keyframes flick{0%{opacity:0}12%{opacity:1}100%{opacity:1}}
+.tw{animation:tw 3.4s ease-in-out infinite}
+.bl{animation:bl 1.1s steps(1) infinite}
+.wb{animation:wb 5s steps(1) infinite}
+.cloud{animation:drift 70s linear infinite}
+.type{transform-box:fill-box;transform-origin:right;animation:reveal 12s steps(41) infinite}
+.cur{animation:bl 1.1s steps(1) infinite,move 12s steps(41) infinite}
+.walk{animation:walk 16s linear infinite}
+.fa{animation:fa .5s steps(1) infinite}.fb{animation:fb .5s steps(1) infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes wb{0%,60%{opacity:1}61%,100%{opacity:.15}}
+@keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(1260px)}}
 @keyframes reveal{0%,8%{transform:scaleX(1)}34%,100%{transform:scaleX(0)}}
 @keyframes move{0%,8%{transform:translateX(0)}34%,100%{transform:translateX(var(--w))}}
-@media (prefers-reduced-motion:reduce){.blink,.tw,.l,.cover,.cur{animation:none!important}.cur{transform:translateX(var(--w))}.cover{display:none}.tw{opacity:.5}}
+@keyframes walk{from{transform:translateX(-60px)}to{transform:translateX(1240px)}}
+@keyframes fa{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes fb{0%,49%{opacity:0}50%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.tw,.bl,.wb,.cloud,.type,.cur,.walk,.fa,.fb{animation:none!important}.type{display:none}.cur{transform:translateX(var(--w))}.tw{opacity:.6}.fb{opacity:0}}
 </style>
-  <polygon points="8,0 252,0 252,4 256,4 256,8 260,8 260,48 256,48 256,52 252,52 252,56 8,56 8,52 4,52 4,48 0,48 0,8 4,8 4,4 8,4" fill="#0F1115"/>
-  <path fill="#E8643A" d="M22 14h3v3h-3zM26 18h3v3h-3zM30 22h3v3h-3zM34 26h3v3h-3zM30 30h3v3h-3zM26 34h3v3h-3zM22 38h3v3h-3z"/><path fill="#ECEAE4" d="M50 14h3v3h-3zM54 14h3v3h-3zM58 14h3v3h-3zM46 18h3v3h-3zM62 18h3v3h-3zM46 22h3v3h-3zM46 26h3v3h-3zM46 30h3v3h-3zM46 34h3v3h-3zM62 34h3v3h-3zM50 38h3v3h-3zM54 38h3v3h-3zM58 38h3v3h-3zM74 14h3v3h-3zM78 14h3v3h-3zM82 14h3v3h-3zM70 18h3v3h-3zM86 18h3v3h-3zM70 22h3v3h-3zM86 22h3v3h-3zM70 26h3v3h-3zM86 26h3v3h-3zM70 30h3v3h-3zM86 30h3v3h-3zM70 34h3v3h-3zM86 34h3v3h-3zM74 38h3v3h-3zM78 38h3v3h-3zM82 38h3v3h-3zM94 14h3v3h-3zM110 14h3v3h-3zM94 18h3v3h-3zM98 18h3v3h-3zM110 18h3v3h-3zM94 22h3v3h-3zM102 22h3v3h-3zM110 22h3v3h-3zM94 26h3v3h-3zM106 26h3v3h-3zM110 26h3v3h-3zM94 30h3v3h-3zM110 30h3v3h-3zM94 34h3v3h-3zM110 34h3v3h-3zM94 38h3v3h-3zM110 38h3v3h-3zM118 14h3v3h-3zM122 14h3v3h-3zM126 14h3v3h-3zM130 14h3v3h-3zM134 14h3v3h-3zM126 18h3v3h-3zM126 22h3v3h-3zM126 26h3v3h-3zM126 30h3v3h-3zM126 34h3v3h-3zM126 38h3v3h-3zM146 14h3v3h-3zM150 14h3v3h-3zM154 14h3v3h-3zM142 18h3v3h-3zM158 18h3v3h-3zM142 22h3v3h-3zM158 22h3v3h-3zM142 26h3v3h-3zM146 26h3v3h-3zM150 26h3v3h-3zM154 26h3v3h-3zM158 26h3v3h-3zM142 30h3v3h-3zM158 30h3v3h-3zM142 34h3v3h-3zM158 34h3v3h-3zM142 38h3v3h-3zM158 38h3v3h-3zM170 14h3v3h-3zM174 14h3v3h-3zM178 14h3v3h-3zM166 18h3v3h-3zM182 18h3v3h-3zM166 22h3v3h-3zM166 26h3v3h-3zM166 30h3v3h-3zM166 34h3v3h-3zM182 34h3v3h-3zM170 38h3v3h-3zM174 38h3v3h-3zM178 38h3v3h-3zM190 14h3v3h-3zM194 14h3v3h-3zM198 14h3v3h-3zM202 14h3v3h-3zM206 14h3v3h-3zM198 18h3v3h-3zM198 22h3v3h-3zM198 26h3v3h-3zM198 30h3v3h-3zM198 34h3v3h-3zM198 38h3v3h-3zM218 14h3v3h-3zM222 14h3v3h-3zM226 14h3v3h-3zM214 18h3v3h-3zM230 18h3v3h-3zM214 22h3v3h-3zM230 22h3v3h-3zM214 26h3v3h-3zM230 26h3v3h-3zM214 30h3v3h-3zM230 30h3v3h-3zM214 34h3v3h-3zM230 34h3v3h-3zM218 38h3v3h-3zM222 38h3v3h-3zM226 38h3v3h-3z"/>
-  <path fill="#A3A8B3" opacity=".55" d="M280 26h8v4h-8zM296 26h8v4h-8zM312 26h8v4h-8zM328 26h8v4h-8zM344 26h8v4h-8zM360 26h8v4h-8zM376 26h8v4h-8zM392 26h8v4h-8zM408 26h8v4h-8zM424 26h8v4h-8zM440 26h8v4h-8zM456 26h8v4h-8zM472 26h8v4h-8zM488 26h8v4h-8zM504 26h8v4h-8zM520 26h8v4h-8zM536 26h8v4h-8zM552 26h8v4h-8zM568 26h8v4h-8zM584 26h8v4h-8zM600 26h8v4h-8zM616 26h8v4h-8zM632 26h8v4h-8zM648 26h8v4h-8zM664 26h8v4h-8zM680 26h8v4h-8zM696 26h8v4h-8zM712 26h8v4h-8zM728 26h8v4h-8zM744 26h8v4h-8zM760 26h8v4h-8zM776 26h8v4h-8zM792 26h8v4h-8zM808 26h8v4h-8zM824 26h8v4h-8zM840 26h8v4h-8zM856 26h8v4h-8zM872 26h8v4h-8zM888 26h8v4h-8zM904 26h8v4h-8zM920 26h8v4h-8zM936 26h8v4h-8z"/>
-  <rect class="blink" x="980" y="22" width="12" height="12" fill="#E8643A"/>
+  <polygon points="8,0 256,0 256,4 260,4 260,8 264,8 264,48 260,48 260,52 256,52 256,56 8,56 8,52 4,52 4,48 0,48 0,8 4,8 4,4 8,4" fill="#0F1115"/>
+  <path  fill="#E8643A" d="M22 14h3v3h-3zM26 18h3v3h-3zM30 22h3v3h-3zM34 26h3v3h-3zM30 30h3v3h-3zM26 34h3v3h-3zM22 38h3v3h-3z"/><path  fill="#F0EEE8" d="M50 14h3v3h-3zM54 14h3v3h-3zM58 14h3v3h-3zM46 18h3v3h-3zM62 18h3v3h-3zM46 22h3v3h-3zM46 26h3v3h-3zM46 30h3v3h-3zM46 34h3v3h-3zM62 34h3v3h-3zM50 38h3v3h-3zM54 38h3v3h-3zM58 38h3v3h-3zM74 14h3v3h-3zM78 14h3v3h-3zM82 14h3v3h-3zM70 18h3v3h-3zM86 18h3v3h-3zM70 22h3v3h-3zM86 22h3v3h-3zM70 26h3v3h-3zM86 26h3v3h-3zM70 30h3v3h-3zM86 30h3v3h-3zM70 34h3v3h-3zM86 34h3v3h-3zM74 38h3v3h-3zM78 38h3v3h-3zM82 38h3v3h-3zM94 14h3v3h-3zM110 14h3v3h-3zM94 18h3v3h-3zM98 18h3v3h-3zM110 18h3v3h-3zM94 22h3v3h-3zM102 22h3v3h-3zM110 22h3v3h-3zM94 26h3v3h-3zM106 26h3v3h-3zM110 26h3v3h-3zM94 30h3v3h-3zM110 30h3v3h-3zM94 34h3v3h-3zM110 34h3v3h-3zM94 38h3v3h-3zM110 38h3v3h-3zM118 14h3v3h-3zM122 14h3v3h-3zM126 14h3v3h-3zM130 14h3v3h-3zM134 14h3v3h-3zM126 18h3v3h-3zM126 22h3v3h-3zM126 26h3v3h-3zM126 30h3v3h-3zM126 34h3v3h-3zM126 38h3v3h-3zM146 14h3v3h-3zM150 14h3v3h-3zM154 14h3v3h-3zM142 18h3v3h-3zM158 18h3v3h-3zM142 22h3v3h-3zM158 22h3v3h-3zM142 26h3v3h-3zM146 26h3v3h-3zM150 26h3v3h-3zM154 26h3v3h-3zM158 26h3v3h-3zM142 30h3v3h-3zM158 30h3v3h-3zM142 34h3v3h-3zM158 34h3v3h-3zM142 38h3v3h-3zM158 38h3v3h-3zM170 14h3v3h-3zM174 14h3v3h-3zM178 14h3v3h-3zM166 18h3v3h-3zM182 18h3v3h-3zM166 22h3v3h-3zM166 26h3v3h-3zM166 30h3v3h-3zM166 34h3v3h-3zM182 34h3v3h-3zM170 38h3v3h-3zM174 38h3v3h-3zM178 38h3v3h-3zM190 14h3v3h-3zM194 14h3v3h-3zM198 14h3v3h-3zM202 14h3v3h-3zM206 14h3v3h-3zM198 18h3v3h-3zM198 22h3v3h-3zM198 26h3v3h-3zM198 30h3v3h-3zM198 34h3v3h-3zM198 38h3v3h-3zM218 14h3v3h-3zM222 14h3v3h-3zM226 14h3v3h-3zM214 18h3v3h-3zM230 18h3v3h-3zM214 22h3v3h-3zM230 22h3v3h-3zM214 26h3v3h-3zM230 26h3v3h-3zM214 30h3v3h-3zM230 30h3v3h-3zM214 34h3v3h-3zM230 34h3v3h-3zM218 38h3v3h-3zM222 38h3v3h-3zM226 38h3v3h-3z"/>
+  <path fill="#6B7080" opacity=".7" d="M284 26h8v4h-8zM300 26h8v4h-8zM316 26h8v4h-8zM332 26h8v4h-8zM348 26h8v4h-8zM364 26h8v4h-8zM380 26h8v4h-8zM396 26h8v4h-8zM412 26h8v4h-8zM428 26h8v4h-8zM444 26h8v4h-8zM460 26h8v4h-8zM476 26h8v4h-8zM492 26h8v4h-8zM508 26h8v4h-8zM524 26h8v4h-8zM540 26h8v4h-8zM556 26h8v4h-8zM572 26h8v4h-8zM588 26h8v4h-8zM604 26h8v4h-8zM620 26h8v4h-8zM636 26h8v4h-8zM652 26h8v4h-8zM668 26h8v4h-8zM684 26h8v4h-8zM700 26h8v4h-8zM716 26h8v4h-8zM732 26h8v4h-8zM748 26h8v4h-8zM764 26h8v4h-8zM780 26h8v4h-8zM796 26h8v4h-8zM812 26h8v4h-8zM828 26h8v4h-8zM844 26h8v4h-8zM860 26h8v4h-8zM876 26h8v4h-8zM892 26h8v4h-8zM908 26h8v4h-8zM924 26h8v4h-8zM940 26h8v4h-8z"/>
+  <rect class="bl" x="980" y="22" width="12" height="12" fill="#E8643A"/>
 </svg>
