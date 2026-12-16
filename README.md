@@ -1,89 +1,29 @@
-<div align="center">
-  <img src="./black_hole_banner_cropped.png" alt="Banner Minimalista Agujero Negro" width="100%" style="border-radius: 15px;" />
-</div>
+# Tomás Medina
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00FFD5&center=true&vCenter=true&width=550&lines=%C2%A1Hola!+Soy+Tom%C3%A1s+Medina+%F0%9F%94%A5;Desarrollador+Backend+;.NET+%26+Next.js+Enthusiast;Resolviendo+Problemas" alt="Typing SVG" />
-</h1>
----
+**Desarrollador de software · backend con C# y .NET**
+Bucaramanga, Colombia · Técnico en Desarrollo de Software (Campuslands) · Practicante de Desarrollo de Software en ESSA (Electrificadora de Santander) desde julio de 2026.
 
-<div align="center">
-  <a href="https://github.com/Tomfmp2?tab=followers">
-    <img src="https://img.shields.io/github/followers/Tomfmp2?label=Seguidores&style=for-the-badge&color=0d6efd"/>
-  </a>
-  <a href="https://github.com/Tomfmp2">
-    <img src="https://komarev.com/ghpvc/?username=Tomfmp2&label=Visitas%20al%20perfil&color=0d6efd&style=for-the-badge" />
-  </a>
-</div>
+Busco un rol de desarrollador backend o full-stack junior, en remoto, híbrido o presencial.
 
----
+## Stack
 
-### Sobre Mí
+- **Backend:** C#, .NET, ASP.NET Core, Entity Framework Core, APIs REST, autenticación con JWT.
+- **Bases de datos:** PostgreSQL, MySQL, SQL Server.
+- **Calidad y entrega:** pruebas unitarias y de integración (xUnit, Testcontainers), Docker, GitHub Actions.
+- **Frontend:** React, TypeScript, Next.js, Tailwind CSS.
 
-<img align="right" width="350" src="https://raw.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Coding GIF" />
+## Proyectos destacados
 
-- Soy un desarrollador de software enfocado en arquitecturas backend, construyendo soluciones escalables con **C# / .NET**.
-- Actualmente profundizando en **Next.js**, **React** y **Desarrollo Frontend** moderno para complementar mis habilidades en el backend.
-- Diseño y construyo Bases de Datos empresariales robustas con **SQL Server, MySQL y PostgreSQL**.
-- Pregúntame sobre **.NET 8, Arquitectura Limpia, APIs o simulaciones de terminal interactivas**.
-- Dato curioso: ¡Desarrollé un emulador de terminal interactivo completamente funcional dentro de mi portafolio web! ¡Échale un vistazo!
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| [**OCAP**](https://github.com/Tomfmp2/OCAP-Open-Conversational-Automation-Platform) | Plataforma open source (Apache-2.0) para construir asistentes de IA que atienden conversaciones en varios canales. Arquitectura modular, pruebas de integración contra PostgreSQL real y pipeline de CI. | .NET, ASP.NET Core, PostgreSQL + pgvector, Redis, RabbitMQ, Next.js, Docker |
+| [**Portafolio**](https://github.com/Tomfmp2/Portafolio) | Mi sitio personal, publicado en [portafolio-alpha-nine-96.vercel.app](https://portafolio-alpha-nine-96.vercel.app). Escenas animadas, versión ES/EN y terminal interactiva. | Next.js, TypeScript, Three.js |
+| [**Transporte S.T.B (backend)**](https://github.com/Tomfmp2/Sistemas-de-Transporte-Bumangu-s-S.T.B-Backend) · [frontend](https://github.com/Tomfmp2/Sistemas-de-Transporte-Bumangu-s-S.T.B) | API de un sistema de transporte urbano con Google OAuth y rutas geoespaciales; cliente web con Feature-Sliced Design. Proyecto en equipo. | ASP.NET Core, PostgreSQL/PostGIS, React, Vite |
+| [**LMS Educational System**](https://github.com/Tomfmp2/LMS-educational-system) | Plataforma de cursos con roles de administrador, docente y estudiante. En línea en [cursosabc.netlify.app](https://cursosabc.netlify.app/). | JavaScript |
+| [**Tiquetes aéreos**](https://github.com/Tomfmp2/Sistema-de-Gesti-n-de-Tiquetes-A-reos) | Aplicación de consola con reservas y programa de millas, persistida en MySQL con EF Core. Proyecto en equipo. | C#, .NET, MySQL |
 
-<br/>
+Trabajo para clientes: la web y la API de inscripción de *La Feria Mágica del Juguete* (Centro Cultural del Oriente), en producción. El código es del cliente y es privado.
 
-<p align="left">
-  <strong>Sígueme en:</strong> <br/><br/>
-  <a href="https://portafolio-alpha-nine-96.vercel.app">
-    <img src="https://img.shields.io/badge/Sitio_Web-Mi%20Portafolio-00ffd5?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/tomasmedinadev/">
-    <img src="https://img.shields.io/badge/LinkedIn-Tomás%20Medina-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:tom.pradamd@gmail.com">
-    <img src="https://img.shields.io/badge/Correo-tom.pradamd%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## Contacto
 
----
-
-### Lenguajes y Herramientas que Domino
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,ts,html,css,react,nextjs,tailwind,vite,mysql,postgres,git,github,docker,azure,linux,vscode,visualstudio,vim,arch&perline=11&theme=dark" />
-  </a>
-</p>
-
----
-
-### Estadísticas de GitHub
-
-<p align="center">
-  <a href="https://github.com/Tomfmp2">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Tomfmp2&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=09090b&locale=es" alt="Estadísticas de GitHub" />
-  </a>
-  <a href="https://github.com/Tomfmp2">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tomfmp2&layout=compact&theme=radical&hide_border=true&bg_color=09090b&locale=es" alt="Lenguajes Principales" />
-  </a>
-</p>
-
----
-
-### Repositorios Destacados
-
-| Repositorio                                                                   | Stack Tecnológico              | Descripción                                                                   |
-| -------------------------------------------------------------------------------- | ---------------------------------- | --------------------------------------------------------------------------------- |
-| [**Portafolio**](https://github.com/Tomfmp2/Portafolio)                       | `Next.js` `React` `Tailwind` | Portafolio web con estética cinemática y terminal interactiva con lógica real. |
-| [**ligaBetplay_C-**](https://github.com/melokaso1/ligaBetplay_C-)             | `C#` `.NET 8`                  | App de consola: Simulador del torneo de la Liga Betplay.                          |
-| [**banking-system-Python**](https://github.com/Tomfmp2/banking-system-Python) | `Python`                         | CLI de sistema bancario con transacciones y algoritmos.                           |
-| [**MySQL-2-final-project**](https://github.com/Tomfmp2/MySQL-2-final-project) | `MySQL` `SQL`                  | Modelo de base de datos comercial para ERP TechDistrib.                           |
-
----
-
-<p align="center">
-  <i>"A veces, la implementación elegante es una función. No un método. No una clase. No un framework. Solo una función."</i><br>
-  <b>— John Carmack</b>
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1e293b,100:450a0a&height=120&section=footer" width="100%"/>
-</div>
+[Portafolio](https://portafolio-alpha-nine-96.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tomasmedinadev/) · tom.pradamd@gmail.com
