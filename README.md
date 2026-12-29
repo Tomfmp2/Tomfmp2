@@ -26,9 +26,7 @@
 | :-- | :-- | :-- |
 | [**OCAP**](https://github.com/Tomfmp2/OCAP-Open-Conversational-Automation-Platform) | Plataforma open source (Apache-2.0) para asistentes de IA que atienden conversaciones en varios canales. Arquitectura modular, pruebas de integración contra PostgreSQL real y CI. | .NET · PostgreSQL + pgvector · Redis · RabbitMQ · Next.js |
 | [**Portafolio**](https://github.com/Tomfmp2/Portafolio) | Mi sitio personal, en español e inglés: siete secciones interactivas con gráficos en WebGL2, sin librerías 3D. [Verlo en vivo](https://medinaprada.dev). | Next.js · TypeScript · WebGL2 |
-| [**Transporte S.T.B**](https://github.com/Tomfmp2/stb-transporte-bumangues-backend) | API de transporte urbano con Google OAuth y rutas geoespaciales, más su [cliente web](https://github.com/Tomfmp2/stb-transporte-bumangues-frontend). En equipo. | ASP.NET Core · PostGIS · React |
-| [**LMS Educational System**](https://github.com/Tomfmp2/LMS-educational-system) | Plataforma de cursos con roles de administrador, docente y estudiante. [En línea](https://cursosabc.netlify.app/). | JavaScript |
-| [**AutoTallerManager**](https://github.com/Tomfmp2/AutoTallerManager) | API para un taller automotriz: clientes, vehículos, órdenes de servicio y facturación, con CQRS y JWT. | ASP.NET Core · PostgreSQL |
+| [**AutoTallerManager**](https://github.com/Tomfmp2/AutoTallerManager) | Gestión de un taller de carros, de la cita a la factura, con acceso por rol. API y web; se abre con un solo comando de Docker. | ASP.NET Core · PostgreSQL · React · TypeScript |
 | [**Tiquetes aéreos**](https://github.com/Tomfmp2/sistema-gestion-tiquetes-aereos) | Aplicación de consola con reservas y programa de millas sobre MySQL. En equipo. | C# · EF Core · MySQL |
 
 Además: la web y la API de inscripción de *La Feria Mágica del Juguete* para el Centro Cultural del Oriente, en producción. El código es del cliente y es privado.
